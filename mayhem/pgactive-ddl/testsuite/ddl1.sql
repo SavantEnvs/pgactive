@@ -1,0 +1,1 @@
+ALTER TABLE public.fuzz_t ADD COLUMN c int;

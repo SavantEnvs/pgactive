@@ -1,0 +1,9 @@
+project: savantenvs/pgactive
+target: pgactive-slotname
+cmds:
+  - cmd: /mayhem/mayhem/build/pg-install/bin/pgactive_fuzz slotname @@
+    afl: true
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pgactive-slotname/testsuite

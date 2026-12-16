@@ -1,0 +1,1 @@
+CREATE TABLE public.d2 (a int); TRUNCATE public.d2; DROP TABLE public.d2;

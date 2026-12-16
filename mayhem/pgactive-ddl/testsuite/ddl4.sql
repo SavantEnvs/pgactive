@@ -1,0 +1,1 @@
+GRANT SELECT ON public.fuzz_t TO fuzz_user;

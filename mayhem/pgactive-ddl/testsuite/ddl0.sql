@@ -1,0 +1,1 @@
+CREATE TABLE public.d1 (a int PRIMARY KEY);

@@ -1,0 +1,2 @@
+postgresql://u@h:5432/db?sslmode=disable
+host=h port=5432 dbname=db user=u

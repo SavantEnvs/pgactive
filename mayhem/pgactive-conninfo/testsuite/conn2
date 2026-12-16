@@ -1,0 +1,2 @@
+host='a b' options='-c x=y'
+service=foo

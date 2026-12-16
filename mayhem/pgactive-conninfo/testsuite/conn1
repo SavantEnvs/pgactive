@@ -1,0 +1,2 @@
+host=/tmp dbname=postgres user=x
+host=/tmp dbname=postgres
